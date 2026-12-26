@@ -1,5 +1,9 @@
+# Folders
 Archive/
-*.app
+development/
 bin/
+
+# Files
+*.app
 scripts/key.txt
 Nyx
